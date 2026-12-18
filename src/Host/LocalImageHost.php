@@ -6,7 +6,7 @@
 namespace PZL\SiteImage\Host;
 
 use Illuminate\Filesystem\Filesystem;
-use Intervention\Image\Drivers\GD\Driver;
+use Intervention\Image\Drivers\Gd\Driver;
 use Intervention\Image\Exceptions\InvalidArgumentException;
 use Intervention\Image\ImageManager;
 use PZL\Http\ResponseCode;
